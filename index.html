@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Flatris</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-wrap">
+  <h1>FLATRIS</h1>
+  <div class="game">
+    <canvas id="board" width="240" height="480"></canvas>
+    <aside class="sidebar">
+      <div class="panel">
+        <h2>Prossimo</h2>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div class="panel">
+        <h2>Punteggio</h2>
+        <p id="score">0</p>
+      </div>
+      <div class="panel">
+        <h2>Linee</h2>
+        <p id="lines">0</p>
+      </div>
+      <div class="panel">
+        <h2>Livello</h2>
+        <p id="level">1</p>
+      </div>
+      <div class="panel controls">
+        <h2>Comandi</h2>
+        <ul>
+          <li>← → Muovi</li>
+          <li>↑ Ruota</li>
+          <li>↓ Discesa</li>
+          <li>Spazio Caduta</li>
+          <li>P Pausa</li>
+          <li>M Musica</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-content">
+      <h2 id="overlay-title">Game Over</h2>
+      <p id="overlay-msg">Premi INVIO per ricominciare</p>
+    </div>
+  </div>
+</div>
+<script src="tetris.js"></script>
+</body>
+</html>
